@@ -14,7 +14,7 @@
 
 
 ## Meetings
-
+[1st Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-1:-February-5,-2023)
 
 
 
