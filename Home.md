@@ -14,6 +14,6 @@
 
 ## Project Deliverables
 
-### Part 2
-[CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
+* Part 2:
+*   [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
 
