@@ -1,4 +1,4 @@
-##Welcome to the AndroidSquad wiki!
+## Welcome to the AndroidSquad wiki!
 
 [Project Problem Description - QRHunter App](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
@@ -12,8 +12,19 @@
 |Anika | anika6 | anikareza6 |
 |Randy | rluna | woopy098 |
 
+
+## Meetings
+
+
+
+
+
 ## Project Deliverables
 
 * Part 2:
-*   [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
+    * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
+
+
+
+ 
 
