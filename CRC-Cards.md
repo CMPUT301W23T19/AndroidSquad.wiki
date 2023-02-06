@@ -1,7 +1,6 @@
 ## QRHunter App
 | Responsibilities | Collaborators |
 | ---- | --- |
-| Allow user to compete with other players by scanning QR codes and collecting scores | Player |
 | Retain information about player | QR code |
 | Calculate sum of QR scores for user | Phone Camera |
 | Calculate number of QR scores scanned | Photo |
@@ -10,14 +9,81 @@
 | Create a name for the QR code | Hash |
 | Create a visual representation of the QR code | User Account |
 | Get geolocation of nearby QR codes | Map |
+| | Score |
+| | Player|
 
 
 ## QR Code
 |Responsibilities|Collaborators|
 | --- | --- |
 |To be scanned | Player |
-|To have a score | |
-|To have a location | |
+|To have a score | Score |
+|To have a location |  Phone Camera |
+| | Geolocation |
+
+## Object
+|Responsibilities|Collaborators|
+| --- | --- |
+|To contain the QR code | Player |
+|To potentially be photographed | QR code |
+| |  Phone Camera |
+| | Photo |
+
+
+## Player
+|Responsibilities|Collaborators|
+| --- | --- |
+|To locate and scan QR codes | Player |
+|To scan as many QR codes as possible | QRHunter app |
+| To scan the highest scoring qr code |  Score |
+| To get the highest sum of scores | Phone Camera |
+|To have a rank in the leaderboard| Photo |
+| To compete with other players | Object |
+|To access the map containing nearby QR codes| Geolocation |
+| To give permission for the app to track QR code | User Account |
+| To take photo of the object containing QR code or not | Map |
+| To access other player accounts | |
+
+
+## User Account
+|Responsibilities|Collaborators|
+| --- | --- |
+|To contain user’s name and contact information | QRHunter app |
+| To be accessed by other players | Player |
+
+## Map 
+|Responsibilities|Collaborators|
+| --- | --- |
+| To show the player’s location | QRHunter app |
+| To show the location of nearby QR code(s) | QR code  |
+|To display points of the nearby QR code(s) | Player |
+| To display distance of the QR code(s) relative to the user| Geolocation |
+
+
+## Hash
+|Responsibilities|Collaborators|
+| --- | --- |
+|To allow the app to calculate a score of the QR code based on its hash  | QRHunter app |
+| | Hash |
+
+
+
+## Geolocation
+|Responsibilities|Collaborators|
+| --- | --- |
+|To belong to a QR code  | QRHunter app |
+|May or may not be stored in the app | Player |
+| | QR Code|
+| |Map|
+
+
+## Score
+|Responsibilities|Collaborators|
+| --- | --- |
+|To belong to a QR code  | QRHunter app |
+|To be calculated by the system| Player |
+| To be summed with other scores | QR Code|
+| To be displayed | |
 
 
 
