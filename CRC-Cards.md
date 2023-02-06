@@ -35,7 +35,7 @@
 | --- | --- |
 |To locate and scan QR codes | Player |
 |To scan as many QR codes as possible | QRHunter app |
-| To scan the highest scoring qr code |  Score |
+| To scan the highest scoring QR code |  Score |
 | To get the highest sum of scores | Phone Camera |
 |To have a rank in the leaderboard| Photo |
 | To compete with other players | Object |
@@ -64,7 +64,7 @@
 |Responsibilities|Collaborators|
 | --- | --- |
 |To allow the app to calculate a score of the QR code based on its hash  | QRHunter app |
-| | Hash |
+| | QR Code |
 
 
 
