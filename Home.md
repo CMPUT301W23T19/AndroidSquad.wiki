@@ -1,4 +1,5 @@
 Welcome to the AndroidSquad wiki!
+
 [Project Problem Description - QRHunter App](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
 ## Team Members
@@ -6,7 +7,7 @@ Welcome to the AndroidSquad wiki!
 |---|---|---|
 |Angela Binobo| binobo| anguhla|
 |Shirley Xie |shutong1|XShirleyXST|
-|Jessie | | |
-|Aamna | | |
-|Anika | | |
-|Randy | | |
+|Jessie | ybin1 | ybin0423 |
+|Aamna | aamna2 | aamnanoor |
+|Anika | anika6 | anikareza6 |
+|Randy | rluna | woopy098 |
