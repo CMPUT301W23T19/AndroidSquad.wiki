@@ -19,7 +19,7 @@
 |To be scanned | Player |
 |To have a score | Score |
 |To have a location |  Phone Camera |
-| | Geolocation |
+| To be hashed | Geolocation |
 
 ## Object
 |Responsibilities|Collaborators|
@@ -41,7 +41,7 @@
 | To compete with other players | Object |
 |To access the map containing nearby QR codes| Geolocation |
 | To give permission for the app to track QR code | User Account |
-| To take photo of the object containing QR code or not | Map |
+| To potentially take photo of the object containing QR code | Map |
 | To access other player accounts | |
 
 
@@ -71,8 +71,8 @@
 ## Geolocation
 |Responsibilities|Collaborators|
 | --- | --- |
-|To belong to a QR code  | QRHunter app |
-|May or may not be stored in the app | Player |
+|To determine the location of a QR code  | QRHunter app |
+|To determine the location of the current player| Player |
 | | QR Code|
 | |Map|
 
