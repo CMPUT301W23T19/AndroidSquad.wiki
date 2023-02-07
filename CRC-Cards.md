@@ -9,6 +9,7 @@
 | Get geolocation of nearby QR codes | Map |
 | |QR code|
 | | Object |
+| | Camera |
 
 
 ## QR Code
@@ -17,6 +18,7 @@
 |To be scanned | Player |
 |To have a score | Score |
 |To have a location |  Geolocation |
+| | Camera |
 
 
 ## Object
@@ -25,6 +27,7 @@
 |To contain the QR code | Player |
 |To potentially be photographed | QR code |
 | To be stored in the player's account |  User Account |
+| | Camera |
 
 
 ## Player
@@ -37,7 +40,7 @@
 | To compete with other players | Geolocation |
 |To access the map containing nearby QR codes| User Account |
 | To give permission for the app to track QR code | Map |
-| To potentially take photo of the object containing QR code | |
+| To potentially take photo of the object containing QR code | Camera |
 | To access other player accounts | |
 | To get the highest sum of scores| |
 
@@ -88,8 +91,11 @@
 | To be displayed on player's account | User Account |
 
 
-
-
+## Camera
+|Responsibilities|Collaborators|
+| --- | --- |
+| To be used by player to scan QR code | Player |
+| To be used by player to potentially take photos of object or location of QR code | Object |
 
 
 
