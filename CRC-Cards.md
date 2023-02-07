@@ -1,17 +1,14 @@
 ## QRHunter App
 | Responsibilities | Collaborators |
 | ---- | --- |
-| Calculate sum of QR scores for user | Phone Camera |
-| Calculate number of QR scores scanned | Photo |
+| Calculate sum of QR scores for user | Score |
+| Calculate number of QR scores scanned | Player |
 | Store the hash of a QR code | Geolocation |
 | Create a name for the QR code | Hash |
 | Create a visual representation of the QR code | User Account |
 | Get geolocation of nearby QR codes | Map |
-| | Score |
-| | Player|
 | |QR code|
 | | Object |
-
 
 
 ## QR Code
@@ -19,8 +16,7 @@
 | --- | --- |
 |To be scanned | Player |
 |To have a score | Score |
-|To have a location |  Phone Camera |
-| | Geolocation |
+|To have a location |  Geolocation |
 
 
 ## Object
@@ -28,9 +24,7 @@
 | --- | --- |
 |To contain the QR code | Player |
 |To potentially be photographed | QR code |
-| To be stored in the player's account |  Phone Camera |
-| | Photo |
-| | User Account |
+| To be stored in the player's account |  User Account |
 
 
 ## Player
@@ -39,13 +33,13 @@
 |To locate and scan QR codes | Player |
 |To scan as many QR codes as possible | QRHunter App |
 | To scan the highest scoring QR code |  Score |
-| To get the highest sum of scores | Phone Camera |
-|To have a rank in the leaderboard| Photo |
-| To compete with other players | Object |
-|To access the map containing nearby QR codes| Geolocation |
-| To give permission for the app to track QR code | User Account |
-| To potentially take photo of the object containing QR code | Map |
+|To have a rank in the leaderboard|Object |
+| To compete with other players | Geolocation |
+|To access the map containing nearby QR codes| User Account |
+| To give permission for the app to track QR code | Map |
+| To potentially take photo of the object containing QR code | |
 | To access other player accounts | |
+| To get the highest sum of scores| |
 
 
 ## User Account
