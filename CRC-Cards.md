@@ -1,16 +1,17 @@
 ## QRHunter App
 | Responsibilities | Collaborators |
 | ---- | --- |
-| Retain information about player | QR code |
 | Calculate sum of QR scores for user | Phone Camera |
 | Calculate number of QR scores scanned | Photo |
-| Display user scores | Object |
 | Store the hash of a QR code | Geolocation |
 | Create a name for the QR code | Hash |
 | Create a visual representation of the QR code | User Account |
 | Get geolocation of nearby QR codes | Map |
 | | Score |
 | | Player|
+| |QR code|
+| | Object |
+
 
 
 ## QR Code
@@ -26,8 +27,9 @@
 | --- | --- |
 |To contain the QR code | Player |
 |To potentially be photographed | QR code |
-| |  Phone Camera |
+| To be stored in the player's account |  Phone Camera |
 | | Photo |
+| | User Account |
 
 
 ## Player
@@ -49,7 +51,11 @@
 |Responsibilities|Collaborators|
 | --- | --- |
 |To contain user’s name and contact information | QRHunter app |
-| To be accessed by other players | Player |
+| To contain history of previous QR codes scanned by user| Player |
+| To display user scores | Score |
+| To store a photo of the object containing the QR code| QR code |
+| To store geolocation of QR code | Object |
+| | Geolocation |
 
 ## Map 
 |Responsibilities|Collaborators|
@@ -73,8 +79,9 @@
 | --- | --- |
 |To determine the location of a QR code  | QRHunter app |
 |To determine the location of the current player| Player |
-| | QR Code|
+| To be stored in the player's account | QR Code|
 | |Map|
+| | User Account|
 
 
 ## Score
@@ -83,7 +90,7 @@
 |To belong to a QR code  | QRHunter app |
 |To be calculated by the system| Player |
 | To be summed with other scores | QR Code|
-| To be displayed | |
+| To be displayed on player's account | User Account |
 
 
 
