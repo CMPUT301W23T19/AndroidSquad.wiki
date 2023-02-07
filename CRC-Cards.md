@@ -21,6 +21,7 @@
 |To have a score | Score |
 |To have a location |  Phone Camera |
 | To be hashed | Geolocation |
+| | Hash |
 
 ## Object
 |Responsibilities|Collaborators|
