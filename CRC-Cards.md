@@ -20,8 +20,8 @@
 |To be scanned | Player |
 |To have a score | Score |
 |To have a location |  Phone Camera |
-| To be hashed | Geolocation |
-| | Hash |
+| | Geolocation |
+
 
 ## Object
 |Responsibilities|Collaborators|
@@ -37,7 +37,7 @@
 |Responsibilities|Collaborators|
 | --- | --- |
 |To locate and scan QR codes | Player |
-|To scan as many QR codes as possible | QRHunter app |
+|To scan as many QR codes as possible | QRHunter App |
 | To scan the highest scoring QR code |  Score |
 | To get the highest sum of scores | Phone Camera |
 |To have a rank in the leaderboard| Photo |
@@ -63,7 +63,7 @@
 | --- | --- |
 | To show the player’s location | QRHunter app |
 | To show the location of nearby QR code(s) | QR code  |
-|To display points of the nearby QR code(s) | Player |
+|To display location of nearby QR code(s) | Player |
 | To display distance of the QR code(s) relative to the user| Geolocation |
 
 
