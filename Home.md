@@ -10,7 +10,7 @@
 |Yewon Bin| ybin1 | ybin0423 |
 |Aamna Noor | aamna2 | aamnanoor |
 |Anika | anika6 | anikareza6 |
-|Randy | rluna | woopy098 |
+|Randy Luna| rluna | woopy098 |
 
 
 ## Meetings
