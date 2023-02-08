@@ -7,8 +7,8 @@
 |US 01.05.01| As a player, I want to see the sum of scores of QR codes that I have scanned. | low
 |US 01.06.01| As a player, I want to see the total number of QR codes that I have scanned. |low
 |US 01.07.01| As a player, I want to see other player’s profiles | medium
-|US 02.01.01| As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. | hard
-|US 02.02.01| As a player, I want to be able to comment on QR codes. | medium
+|US 02.01.01| As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. | hard| 6
+|US 02.02.01| As a player, I want to be able to comment on QR codes. | medium | 4
 |US 02.03.01| As a player, I want to be able to browse QR codes that other players have scanned. | low
 |US 02.04.01| As a player, I want to see that other players have scanned the same QR code. | medium
 |US 02.05.01| As a player, I want QR codes to have a unique human readable name. | medium
