@@ -7,7 +7,7 @@
 |---|---|---|
 |Angela Binobo| binobo| anguhla|
 |Shirley Xie |shutong1|XShirleyXST|
-|Jessie | ybin1 | ybin0423 |
+|Yewon Bin| ybin1 | ybin0423 |
 |Aamna Noor | aamna2 | aamnanoor |
 |Anika | anika6 | anikareza6 |
 |Randy | rluna | woopy098 |
