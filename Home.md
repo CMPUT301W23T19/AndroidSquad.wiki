@@ -25,6 +25,7 @@
 
 * Part 2:
     * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
+    * [Product Backlog](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Product-Backlog)
 
 
 
