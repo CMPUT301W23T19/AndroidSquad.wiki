@@ -17,4 +17,36 @@ _Length_: _2 hours_
 
 _Content_: We mainly discussed and planned out the storyboard as well as our app's colour theme and logo. We have decided on using Figma as the software to create our mockup UI screens and storyboard.
 
-_Contribution_: All members equally participated in the discussion.
+_Division of Responsibilities_: 
+* Shirley: 
+    * Creating the UML Diagram based on the CRC cards - **Completed**
+    * Contributing to forming CRC cards - **Complete**
+    * Contributing to User Interface and Storyboard Planning - **In progress**
+    * Contributing to Figma design of UI - **In progress**
+
+* Angela:
+   * Creating the CRC cards - **Completed**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Contributing to Figma design of UI - **In progress**
+
+* Jessie:
+  * Contributing to User Interface and Storyboard Planning - **In progress**
+  * Main contributor to Figma design of UI - **In progress**
+
+* Anika:
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Main contributor to Figma design of UI - **In progress**
+
+* Aamna:
+   * Creating Product Backlog - **Completed**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Contributing to Figma design of UI - **In progress**
+
+* Randy:
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Main contributor to Figma design of UI - **In progress**
+ 
+
+
+
+
