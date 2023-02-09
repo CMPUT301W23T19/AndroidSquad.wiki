@@ -15,6 +15,8 @@ _Length_: _48 minutes_
 
 _Content_: We look into the Project2 description and Project problem description, also the links and details Ty(Ta) given us. We separate the work into four parts: Product Backlog, User Interface and StoryBoard, and CRC Cards. We decide to discuss on UI and user stories later in Tuesday.
 
+_Contribution_: All members contributed equally in the discussion.
+
 _Division of Responsibilities_: 
 * Shirley: 
     * Creating the UML Diagram based on the CRC cards - **In progress**
