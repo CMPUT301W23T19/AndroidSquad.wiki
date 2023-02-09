@@ -1,6 +1,6 @@
-### 2nd Meeting: February 7, 2023
+## 2nd Meeting: February 7, 2023
 
-## Attendance 
+### Attendance 
 
 * Angela - **present**
 * Shirley - **present**
@@ -9,7 +9,7 @@
 * Jessie - **present**
 * Randy - **present**
 
-## Meeting Notes
+### Meeting Notes
 
 _Start_: _4:00 pm MST_
 
