@@ -17,31 +17,31 @@ _Content_: We look into the Project2 description and Project problem description
 
 _Division of Responsibilities_: 
 * Shirley: 
-    * Created the UML Diagram based on the CRC cards - **In progress**
-    * Contributed to forming CRC cards - **In progress**
-    * Contributed to User Interface and Storyboard Planning - **In progress**
-    * Contributed to Figma design of UI - **In progress**
+    * Creating the UML Diagram based on the CRC cards - **In progress**
+    * Contributing to forming CRC cards - **In progress**
+    * Contributing to User Interface and Storyboard Planning - **In progress**
+    * Contributing to Figma design of UI - **In progress**
 
 * Angela:
-   * Created the CRC cards - **In progress**
-   * Contributed to User Interface and Storyboard Planning - **In progress**
-   * Contributed to Figma design of UI - **In progress**
+   * Creating the CRC cards - **In progress**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Contributing to Figma design of UI - **In progress**
 
 * Jessie:
-  * Contributed to User Interface and Storyboard Planning - **In progress**
+  * Contributing to User Interface and Storyboard Planning - **In progress**
   * Main contributor to Figma design of UI - **In progress**
 
 * Anika:
-   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
    * Main contributor to Figma design of UI - **In progress**
 
 * Aamna:
-   * Created Product Backlog - **In progress**
-   * Contributed to User Interface and Storyboard Planning - **In progress**
-   * Contributed to Figma design of UI - **In progress**
+   * Creating Product Backlog - **In progress**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
+   * Contributing to Figma design of UI - **In progress**
 
 * Randy:
-   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Contributing to User Interface and Storyboard Planning - **In progress**
    * Main contributor to Figma design of UI - **In progress**
  
 
