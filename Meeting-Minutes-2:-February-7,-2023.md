@@ -20,7 +20,7 @@ _Content_: We mainly discussed and planned out the storyboard as well as our app
 _Division of Responsibilities_: 
 * Shirley: 
     * Creating the UML Diagram based on the CRC cards - **Completed**
-    * Contributing to forming CRC cards - **Complete**
+    * Contributing to forming CRC cards - **Completed**
     * Contributing to User Interface and Storyboard Planning - **In progress**
     * Contributing to Figma design of UI - **In progress**
 
