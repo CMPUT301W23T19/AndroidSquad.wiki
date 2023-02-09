@@ -17,32 +17,32 @@ _Content_: We look into the Project2 description and Project problem description
 
 _Division of Responsibilities_: 
 * Shirley: 
-    * Created the UML Diagram based on the CRC cards
-    * Contributed to forming CRC cards
-    * Contributed to User Interface and Storyboard Planning
-    * Contributed to Figma design of UI
+    * Created the UML Diagram based on the CRC cards - **In progress**
+    * Contributed to forming CRC cards - **In progress**
+    * Contributed to User Interface and Storyboard Planning - **In progress**
+    * Contributed to Figma design of UI - **In progress**
 
 * Angela:
-   * Created the CRC cards
-   * Contributed to User Interface and Storyboard Planning
-   * Contributed to Figma design of UI
+   * Created the CRC cards - **In progress**
+   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Contributed to Figma design of UI - **In progress**
 
 * Jessie:
-  * Contributed to User Interface and Storyboard Planning
-  * Main contributor to Figma design of UI
+  * Contributed to User Interface and Storyboard Planning - **In progress**
+  * Main contributor to Figma design of UI - **In progress**
 
 * Anika:
-   * Contributed to User Interface and Storyboard Planning
-   * Main contributor to Figma design of UI
+   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Main contributor to Figma design of UI - **In progress**
 
 * Aamna:
-   * Created Product Backlog
-   * Contributed to User Interface and Storyboard Planning
-   * Contributed to Figma design of UI
+   * Created Product Backlog - **In progress**
+   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Contributed to Figma design of UI - **In progress**
 
 * Randy:
-   * Contributed to User Interface and Storyboard Planning
-   * Main contributor to Figma design of UI
+   * Contributed to User Interface and Storyboard Planning - **In progress**
+   * Main contributor to Figma design of UI - **In progress**
  
 
 
