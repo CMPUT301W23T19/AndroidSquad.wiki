@@ -38,7 +38,7 @@ _Division of Responsibilities_:
    * Main contributor to Figma design of UI - **In progress**
 
 * Aamna:
-   * Creating Product Backlog - **In Progress**
+   * Creating Product Backlog - **Completed**
    * Contributing to User Interface and Storyboard Planning - **In progress**
    * Contributing to Figma design of UI - **In progress**
 
