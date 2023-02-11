@@ -16,6 +16,16 @@ _Start_: _4:00 pm MST_
 _Length_: _2 hours_
 
 _Content_: We mainly discussed and planned out the storyboard as well as our app's colour theme and logo. We have decided on using Figma as the software to create our mockup UI screens and storyboard.
+We splitted up more specific roles to each member, as below. 
+* Scrum Master : Shirley
+* Product Owner : Aamna
+* Development Team: 
+                 * Scribe : Yewon
+                 * Tester : Randy 
+                 * Organizer (of the wiki): Angela
+                 * General Support (assists with all tasks): Anika
+      
+
 
 _Division of Responsibilities_: 
 * Shirley: 
@@ -23,6 +33,7 @@ _Division of Responsibilities_:
     * Contributing to forming CRC cards - **Completed**
     * Contributing to User Interface and Storyboard Planning - **In progress**
     * Contributing to Figma design of UI - **In progress**
+
 
 * Angela:
    * Creating the CRC cards - **Completed**
