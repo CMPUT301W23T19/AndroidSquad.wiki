@@ -19,7 +19,7 @@
 |US 05.02.01| As a player, I want to search for nearby QR codes by using geolocation. | medium | 3
 |US 06.01.01| As a player, I want to see a map of geo-locations of nearby QR codes. | medium | 4
 |US 07.01.01| As a player, I want to see game-wide high scores of all players. | low | 2
-|US 07.02.01| As a player, I want an estimate of my ranking for the highest scoring unique QR code. | high | 6
+|US 07.02.01| As a player, I want an estimate of my ranking for the highest scoring unique QR code. | medium | 3
 |US 08.01.01| As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport. | medium | 4
 |US 08.02.01| As a player, I want to be able to decline recording geolocation for privacy reasons. | low | 1
 |US 09.01.01| As an owner, I don’t want to store big images online. | low | 2
