@@ -16,8 +16,7 @@ _Start_: _4:00 pm MST_
 _Length_: _4 hours_
 
 We completed creating the UI screens and the storyboard for visualizing the user interface, based on the backlog and requirements.
-
-Moreover, through group discussion, we split up more specific roles for each member for further tasks as below. 
+ Moreover, through group discussion, we split up more specific roles for each member for further tasks as below. 
 
 * Scrum Master : Shirley
 * Product Owner : Aamna
