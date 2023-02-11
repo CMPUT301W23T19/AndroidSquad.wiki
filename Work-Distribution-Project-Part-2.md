@@ -13,15 +13,19 @@
 * Contributed to User Interface and Storyboard Planning 
 * Contributed to Figma design of UI
 * Created Descriptions for the UI Mockups
+* Created the Storyboard Sequence
 
 ## Jessie:
 * Contributed to User Interface and Storyboard Planning
 * Main contributor to Figma design of UI 
+* Contributed to Storyboard Sequence
 
 ## Anika:
 * Contributed to User Interface and Storyboard Planning 
 * Main contributor to Figma design of UI
 * Created Descriptions for the UI Mockups
+* Created the Storyboard Sequence
+
 
 ## Aamna:
 * Created Product Backlog
@@ -31,6 +35,8 @@
 ## Randy:
 * Contributed to User Interface and Storyboard Planning
 * Main contributor to Figma design of UI
+* Created the Storyboard Sequence
+
 
  
 
