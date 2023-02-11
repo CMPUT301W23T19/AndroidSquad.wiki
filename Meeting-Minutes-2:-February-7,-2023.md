@@ -19,7 +19,7 @@ _Content_: We mainly discussed and planned out the storyboard as well as our app
 We splitted up more specific roles to each member, as below. 
 * Scrum Master : Shirley
 * Product Owner : Aamna
-* Development Team: 
+* Development Team: **
                  * Scribe : Yewon
                  * Tester : Randy 
                  * Organizer (of the wiki): Angela
