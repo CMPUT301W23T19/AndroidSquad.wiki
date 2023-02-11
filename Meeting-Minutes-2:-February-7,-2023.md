@@ -21,7 +21,7 @@ We splitted up more specific roles to each member, as below.
 * Scrum Master : Shirley
 * Product Owner : Aamna
 * Development Team: 
-     * Scribe : Yewon
+     * Scribe : Jessie
      * Tester : Randy 
      * Organizer (of the wiki): Angela
      * General Support (assists with all tasks): Anika
