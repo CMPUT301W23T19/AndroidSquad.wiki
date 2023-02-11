@@ -14,3 +14,20 @@
 <img width="250" height="600" alt="image" src="https://user-images.githubusercontent.com/101235025/218231793-b87b2dae-864e-4b76-823e-5bf8263d6909.png">
 <img width="250" height="600" alt="image" src="https://user-images.githubusercontent.com/101235025/218231806-2baf1d02-1441-4d5a-808e-9d86345e6d2f.png">
 <img width="250" height="600" alt="image" src="https://user-images.githubusercontent.com/101235025/218232517-5af95b4e-a80d-46ad-8224-d70079b45a11.png">
+
+## Storyboard Sequence
+<img width="685" alt="Screen Shot 2023-02-10 at 7 54 11 PM" src="https://user-images.githubusercontent.com/83625880/218235396-1c97f86f-0277-4ab6-b812-16898db2818d.png">
+
+<img width="374" alt="Screen Shot 2023-02-10 at 7 54 27 PM" src="https://user-images.githubusercontent.com/83625880/218235408-409702b4-c7dc-4e51-8961-59f572ec2b73.png">
+
+<img width="556" alt="Screen Shot 2023-02-10 at 7 54 47 PM" src="https://user-images.githubusercontent.com/83625880/218235414-62b8eb50-0076-4913-8bb9-1076256375b9.png">
+
+<img width="631" alt="Screen Shot 2023-02-10 at 7 55 01 PM" src="https://user-images.githubusercontent.com/83625880/218235426-8b72d75b-a43d-480b-80af-35cfd49b06ea.png">
+
+<img width="518" alt="Screen Shot 2023-02-10 at 7 55 12 PM" src="https://user-images.githubusercontent.com/83625880/218235434-a8b510d8-459e-49bc-8477-50c8737f75a5.png">
+
+<img width="556" alt="Screen Shot 2023-02-10 at 7 55 26 PM" src="https://user-images.githubusercontent.com/83625880/218235458-95202024-6edd-4c4a-b07f-252b34a9e976.png">
+
+<img width="575" alt="Screen Shot 2023-02-10 at 7 55 53 PM" src="https://user-images.githubusercontent.com/83625880/218235485-f0b751dc-0cd8-4eec-beab-3e804b5042b5.png">
+
+
