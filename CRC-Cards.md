@@ -52,7 +52,7 @@
 | To contain history of previous QR codes scanned by user| Player |
 | To display user scores | Score |
 | To store a photo of the object containing the QR code| QR code |
-| To store geolocation of QR code | Object |
+| | Object |
 | | Geolocation |
 
 ## Map 
