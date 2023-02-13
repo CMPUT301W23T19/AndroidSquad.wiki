@@ -60,8 +60,8 @@
 | --- | --- |
 | To show the player’s location | QRHunter app |
 | To show the location of nearby QR code(s) | QR code  |
-|To display location of nearby QR code(s) | Player |
 | To display distance of the QR code(s) relative to the user| Geolocation |
+| | Player |
 
 
 ## Hash
