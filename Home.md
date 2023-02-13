@@ -32,10 +32,9 @@
   * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
   * [Product Backlog](https://github.com/orgs/CMPUT301W23T19/projects/2)
   * [Product Backlog (table format)](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Product-Backlog) 
-  *[UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-and-Storyboard-  Sequences)
+  * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-and-Storyboard-  Sequences)
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-2)
   * [References for Images Used in UI Mockups](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/References)
-
 
 
 
