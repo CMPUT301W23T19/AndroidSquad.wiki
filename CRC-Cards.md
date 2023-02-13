@@ -48,7 +48,7 @@
 ## User Account
 |Responsibilities|Collaborators|
 | --- | --- |
-|To contain user’s name and contact information | QRHunter app |
+|To contain user’s name, contact information and rank in leaderboard | QRHunter app |
 | To contain history of previous QR codes scanned by user| Player |
 | To display user scores | Score |
 | To store a photo of the object containing the QR code| QR code |
