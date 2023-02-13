@@ -7,8 +7,8 @@
 | Create a name for the QR code | Hash |
 | Create a visual representation of the QR code | User Account |
 | Get geolocation of nearby QR codes | Map |
-| |QR code|
-| | Object |
+| To store the geolocation of user scanned QR code |QR code|
+| To store a photo of the object containing the QR code | Object |
 | | Camera |
 
 
@@ -51,7 +51,7 @@
 |To contain user’s name, contact information and rank in leaderboard | QRHunter app |
 | To contain history of previous QR codes scanned by user| Player |
 | To display user scores | Score |
-| To store a photo of the object containing the QR code| QR code |
+| | QR code |
 | | Object |
 | | Geolocation |
 
