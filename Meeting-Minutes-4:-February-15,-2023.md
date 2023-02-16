@@ -14,3 +14,5 @@
 _Start_: _5:00 pm MST_
 
 _Length_: _2 hours_
+
+We reviewed about our split works for project 2, generally discussed about the project 3 and set up the further meeting on this friday. 
