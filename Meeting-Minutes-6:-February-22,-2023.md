@@ -17,11 +17,11 @@ _Length_: _1 hours_
 
 _Description_:
 
-We uploaded the completed Interface works on each branch and discussed the parts to work on for project 2 based on user stories.  We decided to work on the QR code and database part first to branch it out with other functionalities and separated each task to 3 People. Moreover, we shared some ideas for the structure of the database.
+We uploaded the completed Interface works on each branch and discussed the parts to work on for project 3 based on user stories.  We decided to work on the QR code and database part first to branch it out with other functionalities and separated each task to 3 People. Moreover, we shared some ideas for the structure of the database.
 
 
 * QR Code :
-Angella, Aamna, Randy
+Angela, Aamna, Randy
 
 * Database : 
 Shirley, Jessie, Anika
