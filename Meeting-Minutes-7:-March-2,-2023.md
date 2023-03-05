@@ -1,11 +1,10 @@
 ## 7th Meeting: March 2, 2023
 
-## Attendance
+### Attendance 
 
-    * Shirley - **present**  
-    * Anika - **present**  
-    * Jessie - **present**  
-
+* Shirley - **present** 
+* Anika - **present**
+* Jessie - **present**
 
 ### Meeting Notes
 
