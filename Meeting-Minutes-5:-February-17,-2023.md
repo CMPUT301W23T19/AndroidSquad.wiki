@@ -33,12 +33,12 @@ Aamna: User profile, prompt user for photo + geolocation
 
 
 Shirley/Angela : leader board,searching
->Shirley:1  leaderboard screen + search screens
+>Angela: 3 leaderboard screens
 
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/97583199/219824670-0ca7d978-fa86-49b9-8779-2cca01b17022.png">
 
 
->Angela: 3 leaderboard screens
+>Shirley:1  leaderboard screen + search screens
 
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/97583199/219824687-06a5cf81-9e2f-4030-bfca-d93909845de3.png">
 <img width="248" alt="image" src="https://user-images.githubusercontent.com/97583199/219824704-5046c752-e8e5-47ba-86a4-ca16af2e1e6b.png">
