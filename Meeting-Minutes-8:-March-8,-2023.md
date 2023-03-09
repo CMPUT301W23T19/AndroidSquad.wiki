@@ -13,8 +13,12 @@
 
 _Start_: _3:00 pm MST_
 
-_Length_: _2 hours_
+_Length_: _4 hours_
 
 _Description_:
 
 We discussed the parts we worked on the QR code and database so far.
+
+_This week's objective_:
+
+
