@@ -37,6 +37,11 @@
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-2)
   * [References for Images Used in UI Mockups](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/References)
 
+* Part 3:
+  * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
+  * [Product Backlog](https://github.com/orgs/CMPUT301W23T19/projects/2)
+  * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-3:-Halfway-Point)
+
 
 
 
