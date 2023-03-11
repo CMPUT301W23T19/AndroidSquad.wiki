@@ -1,0 +1,44 @@
+**Shirley**
+* Created the firestorm database that stores Player information and QR code information
+* Implementing the Leaderboard and Summary of Score statistics 
+  * US 01.05.01
+  * US 07.01.01
+  * US 01.04.01
+  * US 01.06.01
+  * US 07.02.05
+
+**Angela**
+* Created the Naming system so that the QR code has a unique name
+* Created the Scoring system
+* Created Controller to access and modify QR code information stored in database
+  * US 02.05.01
+  * US 02.01.01
+  * US 08.01.01
+  * US 01.01.01
+
+**Jessie**
+* Created the firestorm database that stores Player information and QR code information
+* Implemented Search for Other Players functionality
+  * US 05.01.01
+  * US 01.07.01
+
+**Aamna**
+* Implemented the Visual Representation system so that the QR code has a unique visual representation
+* Created faces/avatars using an online drawing tool for the visual representation
+  * US 02.06.01
+  * US 01.01.01
+  * US 01.01.01
+  * US 08.01.01
+
+**Anika**
+* Created the firestorm database that stores Player information and QR code information
+* Created Controller to access and modify QR code information stored in database
+* Created Prompt User for Geolocation and Photo of object/QR code functionality
+  * US 01.01.01
+  * US 08.02.01
+
+**Randy**
+* Implemented the Camera and scanning QR code functionality
+* Created Controller to access and modify QR code information stored in database
+  * US 01.01.01
+  * US 02.01.01
