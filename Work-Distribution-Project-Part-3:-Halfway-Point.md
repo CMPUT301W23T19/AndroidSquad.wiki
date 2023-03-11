@@ -1,6 +1,6 @@
 **Shirley**
 * Created XML layout files for the Search for Other Users screens
-* Created the firestore database that stores Player information and QR code information
+* Created the Firestore database that stores Player information and QR code information
 * Implementing the Leaderboard and Summary of Score statistics 
 * Updated the UML diagram
 * Contributed / Completed:
