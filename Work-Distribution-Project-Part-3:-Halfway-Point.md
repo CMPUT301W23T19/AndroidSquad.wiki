@@ -1,6 +1,7 @@
 **Shirley**
 * Created the firestorm database that stores Player information and QR code information
 * Implementing the Leaderboard and Summary of Score statistics 
+* Updated the UML diagram
   * US 01.05.01
   * US 07.01.01
   * US 01.04.01
@@ -11,6 +12,7 @@
 * Created the Naming system so that the QR code has a unique name
 * Created the Scoring system
 * Created Controller to access and modify QR code information stored in database
+* Updated the CRC cards
   * US 02.05.01
   * US 02.01.01
   * US 08.01.01
