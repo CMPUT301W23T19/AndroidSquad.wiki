@@ -24,7 +24,7 @@
 
 **Jessie**
 * Created the XML layout files for the Other Players' Profile and History of QR codes screens 
-* Created the firestorm database that stores Player information and QR code information
+* Created the firestore database that stores Player information and QR code information
 * Implemented Search for Other Players functionality
 * Contributed / Completed:
   * US 05.01.01
@@ -39,11 +39,13 @@
   * US 02.01.01
 
 **Anika**
-* Created the XML layout files for the Map
+* Created the XML layout files for the Map, Camera
+* Displayed the map with user's current location 
 * Contributed to the creation of the app camera 
-* Created the firestorm database that stores Player information and QR code information
+* Created the firestore database that stores Player information and QR code information
 * Created Controller to access and modify QR code information stored in database
 * Created Prompt User for Geolocation and Photo of object/QR code functionality
+
 * Contributed / Completed:
   * US 01.01.01
   * US 08.02.01
