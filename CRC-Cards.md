@@ -76,7 +76,7 @@
 ### LeaderboardActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| To display regional and global ranks and scores of players in different categories| Player |
+| To display global ranks and scores of players in different categories| Player |
 | To display updates of Players' ranks and scores on Leaderboard | |
 | To display rank of current Player | |
 
