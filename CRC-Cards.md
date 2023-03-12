@@ -69,6 +69,7 @@
 | To start PromptforGeolocationActivity | PromptforPhotoActivity |
 | To start PromptforPhotoActivity | |
 | To store location in database | |
+| To start CameraActivity | |
 
 
 ## Leaderboard 
