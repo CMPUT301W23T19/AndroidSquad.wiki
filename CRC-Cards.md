@@ -68,6 +68,8 @@
 | To send QR code contents to QRCodeControllerDB | PromptforGeolocationActivity |
 | To start PromptforGeolocationActivity | PromptforPhotoActivity |
 | To start PromptforPhotoActivity | |
+| To store location in database | |
+
 
 ## Leaderboard 
 ### LeaderboardActivity
