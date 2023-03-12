@@ -1,101 +1,174 @@
-## QRHunter App
-| Responsibilities | Collaborators |
-| ---- | --- |
-| Calculate sum of QR scores for user | Score |
-| Calculate number of QR scores scanned | Player |
-| Store the hash of a QR code | Geolocation |
-| Create a name for the QR code | Hash |
-| Create a visual representation of the QR code | User Account |
-| Get geolocation of nearby QR codes | Map |
-| To store the geolocation of user scanned QR code |QR code|
-| To store a photo of the object containing the QR code | Object |
-| | Camera |
-
-
 ## QR Code
+### QRCode
 |Responsibilities|Collaborators|
 | --- | --- |
-|To be scanned | Player |
-|To have a score | Score |
-|To have a location |  Geolocation |
-| | Camera |
+|To create a unique name  | |
+|To create a score | |
+|To potentially keep its location |  |
+| To calculate its hash | |
+| To create a visual representation |  |
 
-
-## Object
+### ScannedQRCodeActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To contain the QR code | Player |
-|To potentially be photographed | QR code |
-| To be stored in the player's account |  User Account |
-| | Camera |
+|To display summarized QR code information sourced from QRCodeControllerView | QRCodeControllerView|
+|To display a button that allows user to exit out of activity | |
 
-
-## Player
+### QRCodeHistoryActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To locate and scan QR codes | Player |
-|To scan as many QR codes as possible | QRHunter App |
-| To scan the highest scoring QR code |  Score |
-|To have a rank in the leaderboard|Object |
-| To compete with other players | Geolocation |
-|To access the map containing nearby QR codes| User Account |
-| To give permission for the app to track QR code | Map |
-| To potentially take photo of the object containing QR code | Camera |
-| To access other player accounts | |
-| To get the highest sum of scores| |
+|To display comprehensive QR code information sourced from QRCodeControllerView | QRCodeControllerView|
+| To allow users to delete QR codes from history| PlayerController |
+| To send deletions to PlayerController and QRCodeControllerDB| QRCodeControllerDB |
 
-
-## User Account
+### QRCodeControllerDB
 |Responsibilities|Collaborators|
 | --- | --- |
-|To contain user’s name, contact information and rank in leaderboard | QRHunter app |
-| To contain history of previous QR codes scanned by user| Player |
-| To display user scores | Score |
-| | QR code |
-| | Object |
-| | Geolocation |
+|To create a QR Code based on the user-scanned QR code contents| QRCode |
+|To connect to database | Player |
+|To verify if Player has scanned QR code previously| CameraController |
+|To add QR codes with all relevant information to database | |
+|To update values of a QR code in the database |  |
+|To read QR code information from the database | |
+|To receive QR code content from CameraController| |
 
-## Map 
+### QRCodeControllerView
 |Responsibilities|Collaborators|
 | --- | --- |
-| To show the player’s location | QRHunter app |
-| To show the location of nearby QR code(s) | QR code  |
-| To display distance of the QR code(s) relative to the user| Geolocation |
-| To show the score of nearby QR code(s) when selected by the user | Player |
-
-
-## Hash
-|Responsibilities|Collaborators|
-| --- | --- |
-|To allow the app to calculate a score of the QR code based on its hash  | QRHunter app |
-| | QR Code |
-
-
-
-## Geolocation
-|Responsibilities|Collaborators|
-| --- | --- |
-|To determine the location of a QR code  | QRHunter app |
-|To determine the location of the current player| Player |
-| To be stored in the player's account | QR Code|
-| |Map|
-| | User Account|
-
-
-## Score
-|Responsibilities|Collaborators|
-| --- | --- |
-|To belong to a QR code  | QRHunter app |
-|To be calculated by the system| Player |
-| To be summed with other scores | QR Code|
-| To be displayed on player's account | User Account |
+|To get information about QR code from QRCodeControllerDB | QR Code |
+|To send QR code information to ScannedQRCodeActivity| QRCodeControllerDB |
+|To send QR code information to QRCodeHistoryActivity | ScannedQRCodeActivity |
+|To send QR code information to OtherPlayerProfileActivity | QRHistoryActivity |
+| | OtherPlayerProfileActivity |
 
 
 ## Camera
+### CameraActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| To be used by player to scan QR code | Player |
-| To be used by player to potentially take photos of object or location of QR code | Object |
+| To ask for camera permission | Player |
+| To be used by player to scan QR code | |
+| To detect QR code | |
+| To be used by player to potentially take photos of object or location of QR code | |
+
+### PromptforPhotoActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| To ask for player's permission to save a picture of the object containing the QR code  | Player |
+
+### PromptforGeolocationActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| To ask for player's permission to record geolocation of QR code  | Player |
+
+### CameraController
+|Responsibilities|Collaborators|
+| --- | --- |
+| To get QR code contents | QRCodeControllerDB |
+| To send QR code contents to QRCodeControllerDB | PromptforGeolocationActivity |
+| To start PromptforGeolocationActivity | PromptforPhotoActivity |
+| To start PromptforPhotoActivity | |
+
+## Leaderboard 
+### LeaderboardActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| To display regional and global ranks and scores of players in different categories| Player |
+| To display updates of Players' ranks and scores on Leaderboard | |
+| To display rank of current Player | |
+
+### LeaderboardController 
+|Responsibilities|Collaborators|
+| --- | --- |
+| To get Player scores from PlayerController| PlayerController |
+| To send Player scores to LeaderBoardActivity | LeaderBoardActivity |
+| To check if Player scores have changed | |
+| To update LeaderBoard if scores have changed | |
+
+## Player
+### Player
+|Responsibilities|Collaborators|
+| --- | --- |
+|To have a name| |
+|To have a username| |
+
+### SignUpActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display text fields that user can edit| PlayerController |
+|To validate user input| |
+|To send inputs to PlayerController so user can be added to database| |
+
+### LoginActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display buttons allowing user to select which account to sign into| PlayerController |
+
+### UserAccountActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display information about current player | PlayerController |
+| To display button that allows user to edit profile | EditProfileActivity |
+| To get information about player from PlayerController| |
+
+### EditProfileActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To allow users to edit their profile | PlayerController |
+|To validate edits made to profile | |
+|To convey changes to PlayerController| |
+
+### OtherPlayerProfileActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display player information from PlayerController| PlayerController |
+|To display history of previous QR codes scanned by user| QRCodeControllerView |
+|To display comments for each QR code in player's history of scanned QR codes | |
+
+### SearchActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display a search bar that allows user to search for other players| PlayerController |
+|To display list of players that match search| |
+
+### PlayerController 
+|Responsibilities|Collaborators|
+| --- | --- |
+|To create an instance of a Player| Player |
+|To add players to database | OtherPlayerProfileActivity |
+|To update values of players in the database | UserAccountActivity |
+|To get information about other players from database| SearchActivity |
+|To send other players' information from database to OtherPlayerProfileActivity| |
+|To send current user's information from database to UserAccountActivity | |
+|To send other players' usernames from database to SearchActivity | |
+|To get current user's machine code| |
+|To get current user's username from database using machine code| |
+
+
+
+
+
+## Map 
+### MapActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| To display the player’s location | MapController |
+| To display the location of nearby QR code(s) | |
+| To display distance of the QR code(s) relative to the user| |
+| To display the score of nearby QR code(s) when selected by the user | |
+
+### MapController
+|Responsibilities|Collaborators|
+| --- | --- |
+| To get the player’s location from the database| MapActivity |
+| To get the location of nearby QR code(s) | QRCodeControllerDB|
+| To calculate distance of the QR code(s) relative to the user| |
+| To send player and QR code location information to MapActivity | |
+
+
+
+
+
 
 
 
