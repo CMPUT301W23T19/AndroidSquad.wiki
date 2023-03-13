@@ -19,4 +19,4 @@ _Description_:
 - We reviewed our works for project 2, generally discussed the works for project 3 and set up a further meeting on this coming friday, Feb 17th.
 
 ### Goal for this week:
-- Work distribution for xml layout files 
+- Work distribution for Halfway check point
