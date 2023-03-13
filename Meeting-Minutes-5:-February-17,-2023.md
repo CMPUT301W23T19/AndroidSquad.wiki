@@ -15,8 +15,10 @@ _Start_: _5:00 pm MST_
 
 _Length_: _1 hours_
 
-We decidied to work on the UI screens first, based on the storyboard sequence and splitted the task for each.
-We're planning to finish this works by the next meeting on Wednesday, Feb 22th and discuss about further coding works. 
+_Description_:
+
+- We decidied to work on the UI screens first, based on the storyboard sequence and splitted the task for each.
+- We're planning to finish this works by the next meeting on Wednesday, Feb 22th and discuss about further coding works. 
 
 Anika interface : map and scanning qr code
 
@@ -47,6 +49,10 @@ Shirley/Angela : leader board,searching
 Jessie : other user profile, history
 
 <img width="446" alt="image" src="https://user-images.githubusercontent.com/97583199/219824743-44c7d295-e02b-4bff-9c27-4b21deb3f625.png">
+
+## Goal for this week:
+- Finish creating the XML files 
+- Push the files into each branch after creating it 
 
 
 
