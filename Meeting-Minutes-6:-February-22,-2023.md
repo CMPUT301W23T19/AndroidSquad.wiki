@@ -25,3 +25,7 @@ Angela, Aamna, Randy
 
 * Database : 
 Shirley, Jessie, Anika
+
+### Goal for this week:
+- Work on each distribution part for QR code and Database
+- Merge the files into main branch 
