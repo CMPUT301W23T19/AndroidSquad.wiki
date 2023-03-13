@@ -1,3 +1,11 @@
+## Main
+### MainActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display score statistics of current Player  | |
+|To display summary of leaderboard | |
+|To allow the user to start different Activities | |
+
 ## QR Code
 ### QRCode
 |Responsibilities|Collaborators|
@@ -14,12 +22,18 @@
 |To display summarized QR code information sourced from QRCodeControllerView | QRCodeControllerView|
 |To display a button that allows user to exit out of activity | |
 
-### QRCodeHistoryActivity
+### HistoryActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To display comprehensive QR code information sourced from QRCodeControllerView | QRCodeControllerView|
+|To display a list of QR codes scanned by the user | QRCodeControllerView|
 | To allow users to delete QR codes from history| PlayerController |
 | To send deletions to PlayerController and QRCodeControllerDB| QRCodeControllerDB |
+
+### HistoryClickActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+|To display comprehensive QR code information sourced from QRCodeControllerView
+ | QRCodeControllerView|
 
 ### QRCodeControllerDB
 |Responsibilities|Collaborators|
@@ -29,16 +43,15 @@
 |To verify if Player has scanned QR code previously| CameraController |
 |To add QR codes with all relevant information to database | |
 |To update values of a QR code in the database |  |
-|To read QR code information from the database | |
 |To receive QR code content from CameraController| |
 
 ### QRCodeControllerView
 |Responsibilities|Collaborators|
 | --- | --- |
-|To get information about QR code from QRCodeControllerDB | QR Code |
-|To send QR code information to ScannedQRCodeActivity| QRCodeControllerDB |
-|To send QR code information to QRCodeHistoryActivity | ScannedQRCodeActivity |
-|To send QR code information to OtherPlayerProfileActivity | QRHistoryActivity |
+|To get information about QR code | QR Code |
+|To send QR code information to ScannedQRCodeActivity| HistoryActivity |
+|To send QR code information to HistoryActivity | ScannedQRCodeActivity |
+|To send QR code information to OtherPlayerProfileActivity | HistoryClickActivity |
 | | OtherPlayerProfileActivity |
 
 
@@ -67,9 +80,11 @@
 | To get QR code contents | QRCodeControllerDB |
 | To send QR code contents to QRCodeControllerDB | PromptforGeolocationActivity |
 | To start PromptforGeolocationActivity | PromptforPhotoActivity |
-| To start PromptforPhotoActivity | |
-| To store location in database | |
+| To start PromptforPhotoActivity | ScannedQRCodeActivity |
+| To start ScannedQRCodeActivity | |
 | To start CameraActivity | |
+| To store location in database | |
+
 
 
 ## Leaderboard 
@@ -79,14 +94,13 @@
 | To display global ranks and scores of players in different categories| Player |
 | To display updates of Players' ranks and scores on Leaderboard | |
 | To display rank of current Player | |
+| To get Player scores from database| |
 
-### LeaderboardController 
+### RankAdapter
 |Responsibilities|Collaborators|
 | --- | --- |
-| To get Player scores from PlayerController| PlayerController |
-| To send Player scores to LeaderBoardActivity | LeaderBoardActivity |
-| To check if Player scores have changed | |
-| To update LeaderBoard if scores have changed | |
+| To update LeaderBoard with new players | |
+
 
 ## Player
 ### Player
@@ -94,6 +108,8 @@
 | --- | --- |
 |To have a name| |
 |To have a username| |
+|To have a profile picture | |
+|To keep their machine code| |
 
 ### SignUpActivity
 |Responsibilities|Collaborators|
