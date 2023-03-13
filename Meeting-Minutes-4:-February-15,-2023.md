@@ -15,4 +15,8 @@ _Start_: _5:00 pm MST_
 
 _Length_: _2 hours_
 
-We reviewed about our works for project 2, generally discussed the works for project 3 and set up a further meeting on this coming friday, Feb 17th. 
+_Description_:
+- We reviewed our works for project 2, generally discussed the works for project 3 and set up a further meeting on this coming friday, Feb 17th.
+
+### Goal for this week:
+- Work distribution for xml layout files 
