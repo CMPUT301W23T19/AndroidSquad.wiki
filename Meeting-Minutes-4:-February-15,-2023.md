@@ -20,4 +20,6 @@ _Description_:
 - We generally planned to create database and QR code.
 
 ### Goal for this week:
-- Work distribution for Halfway check point
+- Planned work distribution keeping up with date until Halfway check point deadline
+- Planned to finish creating database in meeting 6 to be completed in 2 weeks
+
