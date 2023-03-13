@@ -53,6 +53,7 @@ Jessie : other user profile, history
 ## Goal for this week:
 - Finish creating the XML files 
 - Push the files into each branch after creating it 
+- plan to finish creating database in meeting 6 to be completed in 2 weeks
 
 
 
