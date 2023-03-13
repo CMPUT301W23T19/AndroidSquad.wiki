@@ -1,6 +1,8 @@
 ### User Interface Mockups
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/97583199/224842519-2a4b8b10-4740-47d4-8c57-27dd6c78656c.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/97583199/224845848-173a341d-3b49-4d8f-94d3-94821893e916.png">
+
+
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/97583199/224842812-c646c5ff-ff76-425c-9d00-cffecd9c5b0b.png">
 
 
