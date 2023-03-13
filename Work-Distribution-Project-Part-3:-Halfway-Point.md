@@ -45,8 +45,7 @@
   * US 02.01.01
 
 **Anika**
-* Created the XML layout files for the Map, Camera
-* Displayed the map with user's current location 
+* Created the map with user's current location 
 * Contributed to the creation of the app camera 
 * Created the firestore database that stores Player information and QR code information
 * Created Prompt User for Geolocation and Photo of object/QR code functionality
