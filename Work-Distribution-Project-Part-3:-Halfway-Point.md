@@ -26,12 +26,14 @@
 * Created the XML layout files for the Other Players' Profile and History of QR codes screens 
 * Created the firestore database that stores Player information and QR code information
 * Implemented Search for Other Players functionality
+* Created Controller to update all functionalities related to player scoring of QR code
 * Contributed / Completed:
   * US 05.01.01
   * US 01.07.01
 
 **Aamna**
 * Created the XML layout files for the Player Profile and Prompt for Geolocation and Photo of Object screens
+* Created Controller to update all functionalities related to player scoring of QR code
 * Implemented the Visual Representation system so that the QR code has a unique visual representation
 * Created faces/avatars using an online drawing tool for the visual representation
   * US 02.06.01
