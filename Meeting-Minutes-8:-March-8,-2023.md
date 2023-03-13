@@ -17,8 +17,9 @@ _Length_: _4 hours_
 
 _Description_:
 
-We discussed the parts we worked on the QR code and database so far.
+We discussed the parts we worked on the QR code and database so far. We were having issue with merging each other's file together but resolved this issue at the end. 
 
-_This week's objective_:
+### Goal for this week:
+- Completing the Half-way check point on the Sunday meeting
 
 
