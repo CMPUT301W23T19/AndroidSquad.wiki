@@ -16,3 +16,7 @@ _Description_:
 
 We connected the database to our project and finalized the structure of the database. Moreover, we created mock data for the Player and QR code in the database collection.   
 
+### Goal for this week:
+- Create Database
+- Qr code and camera functionalities
+
