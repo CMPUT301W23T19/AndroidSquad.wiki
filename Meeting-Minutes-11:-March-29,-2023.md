@@ -29,4 +29,4 @@ We tested the functions and checked the feedback for improvements. We briefly di
 - History QR code listview -- ✅ 
 - Other player info listview 
 - browse the QR code other players scanned
-- Permission for camera
+- Permission for camera -- ✅ 
