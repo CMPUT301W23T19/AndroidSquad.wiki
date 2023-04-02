@@ -50,7 +50,7 @@
 * Part 4:
   * [CRC Cards]
   * [UML Diagram]
-  * [Work Distribution]
+  * [Work Distribution] (https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-4)
   * [App UI and Storyboard]
 
 
