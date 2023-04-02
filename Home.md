@@ -47,6 +47,13 @@
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-3:-Halfway-Point)
   * [UI Mockups for Part3](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-for-Part-3)
 
+* Part 4:
+  * [CRC Cards]
+  * [UML Diagram]
+  * [Work Distribution]
+  * [App UI and Storyboard]
+
+
 
 
 
