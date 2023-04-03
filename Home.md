@@ -25,7 +25,7 @@
 * [9th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-9:-March-12,-2023)
 * [10th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-10:-March-23,-2023)
 * [11th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-11:-March-29,-2023)
-* [12the Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-12:-April-2,-2023)
+* [12th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-12:-April-2,-2023)
 
 
 ## Project Deliverables
@@ -52,7 +52,7 @@
   * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
   * [UML Diagram]
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-4)
-  * [App UI and Storyboard]
+  * [App UI and Storyboard](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-and-Storyboard-Sequences-for-part-4)
 
 
 
