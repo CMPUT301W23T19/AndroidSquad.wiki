@@ -14,7 +14,7 @@ _Start_: _1:00 pm MST_
 _Length_: _5 hours_
 
 _Description_:
-We tested the functions and checked the feedback for improvements. We briefly discussed about the demo for nextweek and also set up the last meeting on this sunday (April 2nd) to check every work progress and put the files altogether. 
+We mainly finished all of the requirements for the app it is now all set up to work for player. We also checked the feedbacks for part3  for improvements  and  briefly discussed about the demo for nextweek and also set up the last meeting on this tuesady (April 4th) to practice the demo.
 
 
 ### Goal for this week:
