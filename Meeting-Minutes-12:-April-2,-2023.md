@@ -32,10 +32,9 @@ We tested the functions and checked the feedback for improvements. We briefly di
 (after meeting)
 - Interface mockup, StoryboardSequence -- ✅ 
 - UML diagram, CRC card -- ✅ 
-- demo practice 
-- Testing process
 - Javadocs -- ✅ 
+- Demo Practice
 
 ## Challenges we went through:
 
-- Having trouble with connecting to mock data and database, with bundle crashing 
+- For testing, we had a trouble with connecting to mock data and database, with bundle crashing 
