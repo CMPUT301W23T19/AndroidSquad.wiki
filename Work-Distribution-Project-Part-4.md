@@ -48,6 +48,9 @@
   * US 01.07.01
   * US 02.03.01
   * US 02.01.01
+  * US 01.04.01
+  * US 01.05.01
+  * US 01.06.01
 
 **Anika**
 * Designed and implemented the User Profile Activity for the current player
@@ -60,6 +63,9 @@
   * US 02.03.01
   * US 06.01.01
   * US 08.02.01
+  * US 01.04.01
+  * US 01.05.01
+  * US 01.06.01
 
 **Randy**
 * Implemented the History Activity (displaying user's previously scanned QR codes)
