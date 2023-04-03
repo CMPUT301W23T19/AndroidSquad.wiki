@@ -188,7 +188,7 @@
 ### CommentActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| Manage the UI for adding comments to a QR Code. | FirebaseFirestore|
+| Manage the UI for adding comments to a QR Code. ||
 | Store comments in Firebase. ||
 | Handle button click events for submit and back buttons.| |
 | Retrieve QR code and username from Intent extras.| |
