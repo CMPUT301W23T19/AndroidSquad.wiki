@@ -49,7 +49,7 @@
   * [UI Mockups for Part3](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-for-Part-3)
 
 * Part 4:
-  * [CRC Cards]
+  * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
   * [UML Diagram]
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-4)
   * [App UI and Storyboard]
