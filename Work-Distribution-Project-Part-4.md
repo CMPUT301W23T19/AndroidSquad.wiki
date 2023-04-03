@@ -58,7 +58,7 @@
 * Contributed to displaying QR codes other players have scanned
 * Designed layout of Map and completed function for displaying the current user on the map
 * Contributed to permission checks, specifically recording geolocation of user
-* Contributed to displaying user's profile picture in search function 
+* Contributed to displaying user's profile picture in search activity 
 * Contributed/Completed:
   * US 01.07.01
   * US 02.03.01
