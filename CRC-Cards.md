@@ -206,9 +206,9 @@
 ### CommentListViewActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| Manage the UI for displaying comments of a selected QR Code||
+| Manage the UI for displaying comments of a selected QR Code| CommentAdapter |
 | Retreive the username and QR code name from the previous Activity intent extras ||
-| Retreive comments from FireStore Firebase and populate the Listview with the commentAdapter|FriebaseFirestore,commentAdapter |
+| Retreive comments from FireStore Firebase and populate the Listview with the commentAdapter||
 |Handle the creation of the view to be displayed in the listview||
 |Handle the back button click event to return to the previous acitivity||
 
