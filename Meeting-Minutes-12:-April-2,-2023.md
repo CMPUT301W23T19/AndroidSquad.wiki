@@ -31,7 +31,7 @@ We tested the functions and checked the feedback for improvements. We briefly di
 ## Final Works Left 🏁  :
 (after meeting)
 - Interface mockup, StoryboardSequence -- ✅ 
-- UML diagram, CRC card
+- UML diagram, CRC card -- ✅ 
 - demo practice 
 - Testing process
 - Javadocs -- ✅ 
