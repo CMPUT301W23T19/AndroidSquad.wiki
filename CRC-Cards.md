@@ -185,8 +185,8 @@
 | To send player and QR code location information to MapActivity | |
 
 
-##Comment
-###CommentActivity
+## Comment
+### CommentActivity
 |Responsibilities|Collaborators|
 | --- | --- |
 | Manage the UI for adding comments to a QR Code. | FirebaseFirestore|
@@ -195,7 +195,7 @@
 | Retrieve QR code and username from Intent extras.| Intent |
 | Show success and error messages as Toasts.| Toast |
 
-###CommentAdapter
+### CommentAdapter
 |Responsibilities|Collaborators|
 | --- | --- |
 | Manage the UI for displaying comments of a selected QR Code||
@@ -204,7 +204,7 @@
 | Handle the creation of the view to be displayed in the listview| LayoutInflater |
 | retreive the desired QRcode ID from the position of an item within the adapters data set.| |
 
-###CommentListViewActivity
+### CommentListViewActivity
 |Responsibilities|Collaborators|
 | --- | --- |
 | Manage the UI for displaying comments of a selected QR Code||
