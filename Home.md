@@ -25,6 +25,7 @@
 * [9th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-9:-March-12,-2023)
 * [10th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-10:-March-23,-2023)
 * [11th Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-11:-March-29,-2023)
+* [12the Meeting](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Meeting-Minutes-12:-April-2,-2023)
 
 
 ## Project Deliverables
