@@ -36,10 +36,10 @@
 | --- | --- |
 |Display information about each QR code in HistoryActivity.| HistoryModel |
 |Retrieve QR codes from Firestore database associated with the current user and display them.| FirebaseFirestore, Intent|
-| Set appropriate information to be displayed in each list item view
+|Set appropriate information to be displayed in each list item view
 .| TextView, ImageView |
-| Update the list containing previously scanned QR codes as well as the listView
-.| ArrayAdapter, List<HistoryModel> |
+|Update the list containing previously scanned QR codes as well as the listView
+.|ArrayAdapter, List<HistoryModel> |
 
 ### HistoryModel
 | --- | --- |
