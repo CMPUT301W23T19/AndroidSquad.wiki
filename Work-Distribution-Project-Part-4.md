@@ -67,6 +67,7 @@
 * Contributed to permission checks, specifically recording geolocation of user
 * Updated the CRC cards
 * Contributed to the creation of the javadocs
+* Contributed to the creation of Storyboard sequence
 * Contributed/Completed:
   * US 08.02.01
   * US 01.02.01
