@@ -18,8 +18,8 @@ We mainly finished all of the requirements for the app it is now all set up to w
 
 
 ### Goal for this week:
-- Storyboard Sequence, Interface mockup for updates
-- UML diagram, CRC card updates
+- Storyboard Sequence, Interface mockup for updates -- ✅ 
+- UML diagram, CRC card updates -- ✅ 
 - navigation bar for camera -- ✅ 
 - back button for camera -- ✅ 
 - search for other player, geolocation -- ✅ 
