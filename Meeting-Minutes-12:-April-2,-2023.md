@@ -28,14 +28,13 @@ We tested the functions and checked the feedback for improvements. We briefly di
 - Other player info listview -- ✅ 
 - browse the QR code other players scanned -- ✅ 
 
-## Last work left based on feedbacks:
-
-- Interface mockup, StoryboardSequence
-- Comment on other player's QR code
+## Final Works Left 🏁  :
+(after meeting)
+- Interface mockup, StoryboardSequence -- ✅ 
 - UML diagram, CRC card
-- demo practice
+- demo practice 
 - Testing process
-- Javadocs 
+- Javadocs -- ✅ 
 
 ## Challenges we went through:
 
