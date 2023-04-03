@@ -244,9 +244,15 @@ Open MapActivity to show details of the selected QR Code. | MapActivity
 Handle the event when the back button is clicked. | ImageButton
 
 
-
-
-
+### GeoSearchAdapter
+Responsibilities | Collaborators
+-- | --
+Display QR codes matching user's search. | HashMap
+Retrieve QR code information from Firebase. | Firebase Realtime Database
+Filter QR codes based on user input. | Filter
+Manage the UI for displaying QR codes in a ListView. | ArrayAdapter, LayoutInflater, TextView
+Handle ListView item clicks. | AdapterView.OnItemClickListener
+Log debugging information. | Log
 
 
 
