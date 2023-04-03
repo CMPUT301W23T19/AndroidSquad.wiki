@@ -1,3 +1,4 @@
-UML Diagram up to half-way checkpoint.
+UML Diagram for our project.
 
-![UML to Java](https://user-images.githubusercontent.com/124207725/224847954-d825dabf-1aa5-4c92-b6c3-84ce9b49291b.png)
+
+![UML to Java](https://user-images.githubusercontent.com/124207725/229647688-7ae2e3e8-c095-40eb-baea-9c0be3f9b40c.png)
