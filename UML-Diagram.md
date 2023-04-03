@@ -1,5 +1,4 @@
 UML Diagram for our project.
 
 
-
-![UML to Java](https://user-images.githubusercontent.com/124207725/229648954-42250f95-4e2c-4b37-9e8a-271b7ce4c41f.png)
+![UML to Java](https://user-images.githubusercontent.com/124207725/229650069-67c5af53-3074-4782-890b-0cdf33d73ae4.svg)
