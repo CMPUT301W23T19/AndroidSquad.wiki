@@ -32,6 +32,7 @@
 * Implemented the Search for Users functionality
 * Implemented the search for QR codes based on name functionality
 * Contributed to the search for QR codes based on geolocation (getting and displaying nearby QR codes)
+* Updated UI mockups and Storyboard sequence
 * Contributed/Completed:
   * US 02.02.01
   * US 01.07.01
