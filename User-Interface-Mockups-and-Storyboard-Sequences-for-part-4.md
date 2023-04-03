@@ -1,3 +1,23 @@
+### Interface Mockups 
+- Homepage, user profile, otherplayer search
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/97583199/229488084-8ab328cb-4080-4c12-af55-23376f13234b.png">
+
+- Map, LeaderBoard
+<img width="1001" alt="image" src="https://user-images.githubusercontent.com/97583199/229488244-f725ccab-45eb-4789-96dc-01fbd1f48252.png">
+
+- History, Comment in History
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/97583199/229488336-9237ad56-a685-4e89-904a-fb9bb94738bd.png">
+
+- Camera
+<img width="1048" alt="image" src="https://user-images.githubusercontent.com/97583199/229488932-1fdf068d-6395-44fa-b2c3-aff5573f1c25.png">
+
+
+- Geosearch by QRname
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/97583199/229488671-36ecd9f7-6ea6-4227-bda2-1b5f1ff694fd.png">
+
+
+
+
 ### Storyboard Sequences
 
  -<img width="1000" alt="image" src="https://user-images.githubusercontent.com/97583199/229467501-e2b487b8-88b0-4c3e-b9f3-92c0a0e5bb4d.png">
