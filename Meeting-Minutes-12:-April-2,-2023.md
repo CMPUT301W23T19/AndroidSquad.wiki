@@ -28,7 +28,7 @@ We tested the functions and checked the feedback for improvements. We briefly di
 - Other player info listview -- ✅ 
 - browse the QR code other players scanned -- ✅ 
 
-## Final Works Left 🏁  :
+## Final Works Left 🏁  
 (after meeting)
 - Interface mockup, StoryboardSequence -- ✅ 
 - UML diagram, CRC card -- ✅ 
