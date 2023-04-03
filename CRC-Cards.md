@@ -25,14 +25,36 @@
 ### HistoryActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To display a list of QR codes scanned by the user | QRCodeControllerView|
-| To allow users to delete QR codes from history| PlayerController |
-| To send deletions to PlayerController and QRCodeControllerDB| QRCodeControllerDB |
+|Manage the UI for displaying a ListView of previously scanned QR codes by the current user.| None|
+|Retrieve the username from the previous activity's Intent extras.| Intent |
+| Retrieve QR code information from Firestore Firebase and populate the ListView with the HistoryAdapter.| FirebaseFirestore, HistoryAdapter |
+| Handle the creation of the view to be displayed in the ListView.|LayoutInflater |
+| Handle the item click event to start PreviouslyScannedQRCodeActivity and pass information of the selected QR Code.| PreviouslyScannedQRCodeActivity |
+| Get data from the child activity (PreviouslyScannedQRCodeActivity) and update the ListView if delete event occurred.| PreviouslyScannedQRCodeActivity |
+
+### HistoryAdapter
+| --- | --- |
+|Display information about each QR code in HistoryActivity.| HistoryModel |
+|Retrieve QR codes from Firestore database associated with the current user and display them.| FirebaseFirestore, Intent|
+| Set appropriate information to be displayed in each list item view
+.| TextView, ImageView |
+| Update the list containing previously scanned QR codes as well as the listView
+.| ArrayAdapter, List<HistoryModel> |
+
+### HistoryModel
+| --- | --- |
+|Store information for a QR Code that has been scanned in the past.||
+|retrieve the name of the QR code||
+|retrieve the score of the QR code||
+|Retrieve the location of the QR code||
+|Retrieve the count of players who have scanned the QR code||
+|Retrieve the list of features for the QR code's visual representation||
 
 ### HistoryClickActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To display comprehensive QR code information sourced from QRCodeControllerView| QRCodeControllerView|
+|To display comprehensive QR code information sourced from QRCodeControllerView
+ | QRCodeControllerView|
 
 ### QRCodeControllerDB
 |Responsibilities|Collaborators|
@@ -188,29 +210,43 @@
 ### CommentActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| Manage the UI for adding comments to a QR Code. ||
-| Store comments in Firebase. ||
-| Handle button click events for submit and back buttons.| |
-| Retrieve QR code and username from Intent extras.| |
-| Show success and error messages as Toasts.| |
+| Manage the UI for adding comments to a QR Code. | FirebaseFirestore|
+| Store comments in Firebase. | EditText|
+| Handle button click events for submit and back buttons.| Button |
+| Retrieve QR code and username from Intent extras.| Intent |
+| Show success and error messages as Toasts.| Toast |
 
 ### CommentAdapter
 |Responsibilities|Collaborators|
 | --- | --- |
 | Manage the UI for displaying comments of a selected QR Code||
 | Retrieve comments from a List of HashMaps ||
-| Set the test of the 'username' TextView to display the username in hashmap||
-| Handle the creation of the view to be displayed in the listview| |
+| Set the test of the 'username' TextView to display the username in hashmap|TextView |
+| Handle the creation of the view to be displayed in the listview| LayoutInflater |
 | retreive the desired QRcode ID from the position of an item within the adapters data set.| |
 
 ### CommentListViewActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-| Manage the UI for displaying comments of a selected QR Code| CommentAdapter |
-| Retreive the username and QR code name from the previous Activity intent extras ||
-| Retreive comments from FireStore Firebase and populate the Listview with the commentAdapter||
-|Handle the creation of the view to be displayed in the listview||
-|Handle the back button click event to return to the previous acitivity||
+| Manage the UI for displaying comments of a selected QR Code||
+| Retreive the username and QR code name from the previous Activity intent extras | Intent|
+| Retreive comments from FireStore Firebase and populate the Listview with the commentAdapter|FriebaseFirestore,commentAdapter |
+|Handle the creation of the view to be displayed in the listview|LayoutInflater |
+|Handle the back button click event to return to the previous acitivity| imageButton|
+
+### GeoSearchActivity 
+Responsibilities | Collaborators
+-- | --
+Display a list of QR Codes with known locations for the user to search. | GeoSearchAdapter
+Retrieve QR Code information from Firebase database. | FirebaseFirestore, CollectionReference, DocumentSnapshot, QuerySnapshot
+Filter the list based on user input in the search view. | SearchView
+Open MapActivity to show details of the selected QR Code. | MapActivity
+Handle the event when the back button is clicked. | ImageButton
+
+
+
+
+
 
 
 
