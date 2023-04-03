@@ -151,13 +151,6 @@
 | To display button that allows user to edit profile | EditProfileActivity |
 | To get information about player from PlayerController| |
 
-### EditProfileActivity
-|Responsibilities|Collaborators|
-| --- | --- |
-|To allow users to edit their profile | PlayerController |
-|To validate edits made to profile | |
-|To convey changes to PlayerController| |
-
 ### OtherPlayerProfileActivity
 |Responsibilities|Collaborators|
 | --- | --- |
