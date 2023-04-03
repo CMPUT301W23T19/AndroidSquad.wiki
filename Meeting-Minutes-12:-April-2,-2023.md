@@ -14,7 +14,7 @@ _Start_: _1:00 pm MST_
 _Length_: _5 hours_
 
 _Description_:
-We mainly finished all of the requirements for the app and it is now all set up to work for player. We also checked the feedbacks for part3  for improvements and briefly discussed about the demo for nextweek in which we're going to practice the demo on the last meeting on this tuesady (April 4th).
+We mainly finished all of the requirements for the app and it is now all set up to work for player. We also checked the feedbacks for part3  for improvements and briefly discussed about the demo for nextweek in which we're going to practice on the last meeting on this tuesady (April 4th).
 
 
 ### Goal for this week:
