@@ -32,8 +32,7 @@
 ### HistoryClickActivity
 |Responsibilities|Collaborators|
 | --- | --- |
-|To display comprehensive QR code information sourced from QRCodeControllerView
- | QRCodeControllerView|
+|To display comprehensive QR code information sourced from QRCodeControllerView| QRCodeControllerView|
 
 ### QRCodeControllerDB
 |Responsibilities|Collaborators|
