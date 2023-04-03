@@ -64,6 +64,7 @@
 * Implemented the History Activity (displaying user's previously scanned QR codes)
 * Implemented QR code profile containing comprehensive information about a previously scanned QR code
 * Contributed to permission checks, specifically recording geolocation of user
+* Updated the CRC cards
 * Contributed to the creation of the javadocs
 * Contributed/Completed:
   * US 08.02.01
