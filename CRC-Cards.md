@@ -185,6 +185,33 @@
 | To send player and QR code location information to MapActivity | |
 
 
+#Comment
+##CommentActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| Manage the UI for adding comments to a QR Code. | FirebaseFirestore|
+| Store comments in Firebase. | EditText|
+| Handle button click events for submit and back buttons.| Button |
+| Retrieve QR code and username from Intent extras.| Intent |
+| Show success and error messages as Toasts.| Toast |
+
+##CommentAdapter
+|Responsibilities|Collaborators|
+| --- | --- |
+| Manage the UI for displaying comments of a selected QR Code||
+| Retrieve comments from a List of HashMaps ||
+| Set the test of the 'username' TextView to display the username in hashmap|TextView |
+| Handle the creation of the view to be displayed in the listview| LayoutInflater |
+| retreive the desired QRcode ID from the position of an item within the adapters data set.| |
+
+##CommentListViewActivity
+|Responsibilities|Collaborators|
+| --- | --- |
+| Manage the UI for displaying comments of a selected QR Code||
+| Retreive the username and QR code name from the previous Activity intent extras | Intent|
+| Retreive comments from FireStore Firebase and populate the Listview with the commentAdapter|FriebaseFirestore,commentAdapter |
+|Handle the creation of the view to be displayed in the listview|LayoutInflater |
+|Handle the back button click event to return to the previous acitivity| imageButton|
 
 
 
