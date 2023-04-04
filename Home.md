@@ -50,7 +50,7 @@
 
 * Part 4:
   * [CRC Cards]( https://github.com/CMPUT301W23T19/AndroidSquad/wiki/CRC-Cards)
-  * [UML Diagram]
+  * [UML Diagram](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/UML-Diagram)
   * [Work Distribution](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/Work-Distribution-Project-Part-4)
   * [App UI and Storyboard](https://github.com/CMPUT301W23T19/AndroidSquad/wiki/User-Interface-Mockups-and-Storyboard-Sequences-for-part-4)
 
